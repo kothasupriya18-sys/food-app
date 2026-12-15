@@ -1,0 +1,130 @@
+/* Cart Container */
+
+.cart-container {
+  padding: 30px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.cart-container h1 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 30px;
+}
+
+/* Cart Products */
+
+.cart-products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.cart-item {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0,0,0,.1);
+  text-align: center;
+}
+
+.cart-item img {
+  width: 140px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* Quantity Controls */
+
+.quantity-controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  margin: 15px 0;
+}
+
+.quantity-controls button {
+  background: #16a34a;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+/* Remove Button */
+
+.remove-btn {
+  background: #e53935;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* Grand Total */
+
+.cart-total {
+  margin-top: 30px;
+  padding: 20px;
+  background: #f0fff4;
+  text-align: right;
+  border-radius: 10px;
+}
+
+.cart-total h2 {
+  color: #15803d;
+}
+
+/* Empty Cart */
+
+.empty-cart {
+  text-align: center;
+  padding: 50px 20px;
+}
+
+/* Clear Cart Button */
+
+.clear-cart-section {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 20px;
+}
+
+.clear-cart-btn {
+  background: #e53935;
+  color: white;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 7px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.clear-cart-btn:hover {
+  background: #b71c1c;
+  transform: scale(1.04);
+}
+
+/* Checkout Button */
+
+.checkout-btn {
+  background: #16a34a;
+  color: white;
+  border: none;
+  padding: 13px 25px;
+  border-radius: 7px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.checkout-btn:hover {
+  background: #15803d;
+}
