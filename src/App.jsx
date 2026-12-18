@@ -13,6 +13,8 @@ import { useSelector } from "react-redux";
 import Home from "./Home";
 import Veg from "./Veg";
 import NonVeg from "./Nonveg";
+import Desserts from "./Desserts";
+import Drinks from "./Drinks";
 import AboutUs from "./AboutUs";
 import Cart from "./Cart";
 
@@ -64,6 +66,14 @@ function App() {
               🍗 Non-Veg
             </Link>
 
+            <Link to="/desserts" className="nav-link">
+            🧁 Desserts
+            </Link>
+
+            <Link to="/drinks" className="nav-link">
+            🥤 Drinks
+            </Link>
+
             <Link to="/aboutus" className="nav-link">
               ℹ️ About Us
             </Link>
@@ -104,6 +114,16 @@ function App() {
             <Route
               path="/nonveg"
               element={<NonVeg />}
+            />
+
+            <Route
+             path="/desserts" 
+             element={<Desserts />} 
+            />
+
+            <Route
+             path="/drinks"
+            element={<Drinks />} 
             />
 
             <Route
