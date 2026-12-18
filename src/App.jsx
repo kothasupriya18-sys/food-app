@@ -15,7 +15,7 @@ import Veg from "./Veg";
 import NonVeg from "./Nonveg";
 import Desserts from "./Desserts";
 import Drinks from "./Drinks";
-import AboutUs from "./AboutUs";
+import AboutUs from "./Aboutus.jsx";
 import Cart from "./Cart";
 
 import "./App.css";
